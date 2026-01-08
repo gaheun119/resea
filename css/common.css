@@ -1,0 +1,133 @@
+/* Font____________________ */
+/* Header */
+header .site_name{font-size: 1.2rem;}
+header .gnb .main{font-size: 2rem;}
+header .gnb .main .lnb li{font-size: 1.4rem;}
+
+/* main */
+.txt_main{
+  font-size: 6.4rem;
+  line-height: 7.4rem;
+  word-break: keep-all;
+}
+.txt_main_sub{
+  font-size: 2.8rem;
+  line-height: 3.8rem;
+  word-break: keep-all;
+}
+
+/* common */
+h3.tit{
+  font-size: 4.8rem;
+  line-height: 5.4rem;
+  font-weight: 700;
+  word-break: keep-all;
+}
+.txt_tit{
+  font-size: 3.2rem;
+  line-height: 4.2rem;
+  font-weight: 500;
+  word-break: keep-all;
+}
+.txt_detail{
+  font-size: 1.8rem;
+  line-height: 3rem;
+  font-weight: 400;
+  word-break: keep-all;
+}
+/* card (s2_col/s4_card) */
+.card_tit{
+  font-size: 2.8rem;
+  font-weight: 700;
+  word-break: keep-all;
+}
+.card_txt{
+  font-size: 1.8rem;
+  line-height: 3rem;
+  font-weight: 400;
+  word-break: keep-all;
+}
+/* s3 */
+.data_txt .num{
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--primary2);
+}
+.data_txt .count{
+  font-size: 4.8rem;
+  font-weight: 700;
+}
+.data_txt .data_sub{
+  font-size: 1.8rem;
+}
+
+/* btn */
+.btn_section a{
+  background-color: var(--black);
+  color: var(--white);
+  width: 15rem;
+  height: 5rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 1.6rem;
+  font-weight: 500;
+  border-radius: 5.2rem;
+  transition: 0.3s ease-in-out;
+}
+.btn_section a:hover{
+  background-color: var(--primary2);
+  color:var(--white);
+}
+
+/* tab */
+.tab_menu{
+  display: flex;
+  gap: 2rem;
+}
+.tab_menu li{
+  background-color: var(--gray-light);
+  color: var(--black);
+  width: 12rem;
+  height: 3.6rem;
+  display: flex;
+  border-radius: 2rem;
+  justify-content: center;
+  align-items: center;
+  font-size: 1.4rem;
+  font-weight: 500;
+  cursor: pointer;
+}
+.tab_menu li:hover,
+.tab_menu li.active{
+  background-color: var(--primary2);
+  color: var(--white);
+}
+
+/* color */
+:root {
+  --primary1: #9CF0F0; 
+  --primary2: #E82173;
+  --primary1-light: #E2FAFA; 
+  --primary2-light: rgba(232, 33, 115, 0.5); 
+  --sub1: #4300E2; 
+  --sub2: #F6E9A7; 
+  --black: #000000;
+  --white: #FFFFFF;
+  --gray-light: #B5B5B5;
+  --gray-dark: #555555;
+}
+
+/* Section */
+section{
+  scroll-margin-top: 8rem;
+  padding: 10rem 5rem;
+  position: relative;
+  z-index: 0; 
+}
+.inner{
+  max-width: 130rem;
+  margin: auto;
+  position: relative;
+  height: 100%; 
+}
